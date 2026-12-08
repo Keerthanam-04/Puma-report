@@ -1,0 +1,214 @@
+{
+  "month": "2026-10",
+  "label": "October 2026",
+  "complete": true,
+  "source": "October deck + November reference deck",
+  "channels": {
+    "Shopee PH": {
+      "conversations": 2956,
+      "response_rate": 100.0,
+      "avg_rt_min": 100.0,
+      "csat": 42.5,
+      "ai_csat": 75.4,
+      "revenue_usd": 14800.0
+    },
+    "Shopee MY": {
+      "conversations": 1285,
+      "response_rate": 99.77,
+      "avg_rt_min": 121.3,
+      "csat": 59.2,
+      "ai_csat": 77.1,
+      "revenue_usd": 9200.0
+    },
+    "Shopee SG": {
+      "conversations": 671,
+      "response_rate": 100.0,
+      "avg_rt_min": 142.0,
+      "csat": 44.7,
+      "ai_csat": 78.0,
+      "revenue_usd": 3900.0
+    },
+    "Lazada PH": {
+      "conversations": 834,
+      "response_rate": 99.52,
+      "avg_rt_min": 68.9,
+      "csat": 71.2,
+      "ai_csat": 65.7,
+      "revenue_usd": 1900.0
+    },
+    "Lazada MY": {
+      "conversations": 300,
+      "response_rate": 100.0,
+      "avg_rt_min": 48.2,
+      "csat": 80.0,
+      "ai_csat": 79.9,
+      "revenue_usd": 1600.0
+    },
+    "Lazada SG": {
+      "conversations": 121,
+      "response_rate": 100.0,
+      "avg_rt_min": 47.7,
+      "csat": 66.7,
+      "ai_csat": 79.5,
+      "revenue_usd": 700.0
+    },
+    "TikTok MY": {
+      "conversations": 1540,
+      "response_rate": 99.63,
+      "avg_rt_min": 94.4,
+      "csat": 71.8,
+      "ai_csat": 79.1,
+      "revenue_usd": 54500.0
+    }
+  },
+  "totals": {
+    "conversations": 7707,
+    "response_rate": 99.84,
+    "avg_rt_min": 99.9,
+    "revenue_usd": 86600,
+    "revenue_shopee": 27800,
+    "revenue_lazada": 4200,
+    "revenue_tiktok": 54500,
+    "orders_shopee": 622,
+    "orders_lazada": 102,
+    "conv_shopee": 4912,
+    "conv_lazada": 1255,
+    "csat_shopee": 49.0,
+    "csat_lazada": 72.6,
+    "csat_tiktok": 71.8
+  },
+  "categories": {
+    "Product Inquiry": 10692,
+    "Refund": 338,
+    "Return": 163,
+    "Cancellation": 76,
+    "Shipment / Delay": 3,
+    "Payment Issue": 10,
+    "Damaged / Wrong Item": 2
+  },
+  "tagged_total": 11284,
+  "return_refund_chats": 501,
+  "sentiment": {
+    "total": 11284,
+    "positive": 513,
+    "negative": 11,
+    "neutral": 10760
+  },
+  "sentiment_by_channel": {
+    "Shopee PH": {
+      "pos": 428,
+      "neg": 6,
+      "total": 4756
+    },
+    "Shopee MY": {
+      "pos": 28,
+      "neg": 0,
+      "total": 2000
+    },
+    "Shopee SG": {
+      "pos": 11,
+      "neg": 0,
+      "total": 786
+    },
+    "Lazada PH": {
+      "pos": 31,
+      "neg": 2,
+      "total": 1938
+    },
+    "Lazada MY": {
+      "pos": 2,
+      "neg": 1,
+      "total": 200
+    },
+    "Lazada SG": {
+      "pos": 2,
+      "neg": 0,
+      "total": 77
+    },
+    "TikTok MY": {
+      "pos": 11,
+      "neg": 2,
+      "total": 1571
+    }
+  },
+  "negative_drivers": {
+    "Product Inquiry": {
+      "neg": 10,
+      "total": 10692
+    },
+    "Return/Refund": {
+      "neg": 1,
+      "total": 501
+    },
+    "Cancellation": {
+      "neg": 0,
+      "total": 76
+    },
+    "Shipment / Delay": {
+      "neg": 0,
+      "total": 3
+    }
+  },
+  "stock": {
+    "mentions": 295,
+    "restock": 229,
+    "by_channel": {
+      "Shopee PH": 160,
+      "Shopee MY": 107,
+      "Shopee SG": 18,
+      "Lazada PH": 3,
+      "Lazada MY": 4,
+      "Lazada SG": 0,
+      "TikTok MY": 3
+    }
+  },
+  "gift_enquiries": 85,
+  "top_products_carry": {
+    "TikTok MY": {
+      "label": "September 2026",
+      "items": [
+        [
+          "PUMA Speedcat Ballet Suede Women's Shoes (Black), Kasut Wanita",
+          null
+        ],
+        [
+          "PUMA Unisex Leadcat Slide Sports Sandals Swimming/Beach (Black), Selipar Uniseks",
+          null
+        ],
+        [
+          "PUMA Unisex Shuffle Shoes (White-Green), Kasut Uniseks",
+          null
+        ],
+        [
+          "PUMA Cilia Mode Coquette Women's Sneakers (White), Kasut Wanita",
+          null
+        ],
+        [
+          "PUMA Unisex COMET 2 ALT Beta Running Shoes (Black), Kasut Uniseks",
+          null
+        ],
+        [
+          "PUMA Unisex Caracal Sneaker's (White), Kasut Uniseks",
+          null
+        ],
+        [
+          "PUMA Unisex SOFTRIDE Cosmic SLIPTECH™ Sneakers (Gray), Kasut Uniseks",
+          null
+        ],
+        [
+          "[NEW] PUMA MagMax NITRO™ 2 Women's Running Shoes (Gray), Kasut Wanita",
+          null
+        ],
+        [
+          "[NEW] PUMA Speedcat Ballet Aéré Women's Sneakers (Brown), Kasut Wanita",
+          null
+        ],
+        [
+          "[NEW] PUMA Unisex Ferrari Speedcat Sneakers (Black), Kasut Uniseks",
+          null
+        ]
+      ]
+    }
+  },
+  "warnings": []
+}

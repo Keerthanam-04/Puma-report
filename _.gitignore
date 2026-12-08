@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# client data never goes in git
+*.csv
+*.xlsx
+*.pptx
+snap_*.json
+output/
+.DS_Store
+!templates/*.pptx
